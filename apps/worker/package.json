@@ -1,0 +1,27 @@
+{
+  "name": "worker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VivianNova/CUCU-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/VivianNova/CUCU-website/issues"
+  },
+  "homepage": "https://github.com/VivianNova/CUCU-website#readme",
+  "type": "module",
+  "dependencies": {
+    "bullmq": "^6.7.10",
+    "dotenv": "^18.0.10",
+    "ioredis": "^6.1.0",
+    "pino": "^10.4.0"
+  }
+}
